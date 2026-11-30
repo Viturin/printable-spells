@@ -105,7 +105,7 @@
         <profile>
             <id>fetch-foundry-pf2e-spells</id>
             <properties>
-                <foundry.version>pf2e-8.7.1</foundry.version>
+                <foundry.version>pf2e-8.7.2</foundry.version>
                 <it.includedTags>generated-data</it.includedTags>
             </properties>
             <build>
